@@ -5,3 +5,5 @@ matplotlib
 joblib
 lightgbm
 shap
+streamlit
+altair
